@@ -125,6 +125,7 @@ export const apps: AppTool[] = [
         category: "Marketing / Utilities",
         status: "Live",
         techStack: ["React", "TypeScript", "Tailwind CSS"],
+        url: "https://wiseapp-pricing-calculator.vercel.app/",
     },
 ];
 
